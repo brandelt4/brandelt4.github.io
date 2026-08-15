@@ -10,7 +10,7 @@ title: About
     <p>
       My name is <strong>Alexey Zakharov</strong>, and I am a PhD student at the <strong>Whiteson Research Lab</strong> 
       at the University of Oxford, where I am supervised by 
-      <a href="https://www.cs.ox.ac.uk/people/shimon.whiteson/" target="_blank">Prof Shimon Whiteson</a>. I am also currently a research intern at <strong>Five AI</strong>, working on <strong>VLAs</strong> and <strong>autonomous driving</strong>.
+      <a href="https://www.cs.ox.ac.uk/people/shimon.whiteson/" target="_blank">Prof Shimon Whiteson</a>. I am also currently a Research Scientist Intern at <strong>Meta</strong>, working on <strong>robotics and dexterous manipulation</strong>. Previously, I was at <strong>Five AI</strong> researching autonomous driving using VLAs. 
     </p>
 
     <p>
@@ -26,7 +26,7 @@ title: About
     <h2>Research Interests</h2>
     <p>
       My research focuses on building adaptive agents that can safely navigate complex environments to achieve desired outcomes. 
-      I am particularly interested in <strong>model-based reinforcement learning, VLAs, and foundation models</strong>.
+      I am particularly interested in <strong>model-based reinforcement learning, latent action models, VLAs, and foundation models</strong>.
     </p>
 
     <h2>Contact</h2>
