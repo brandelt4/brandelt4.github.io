@@ -25,6 +25,24 @@ title: Research
     <div class="research-grid">
 
       <div class="research-item">
+        <img src="/assets/img/qso.png" alt="Q-Shaped Options" class="research-image">
+        <div class="research-content">
+          <h3><a href="https://arxiv.org/abs/2610.12135" target="_blank">Q-Shaped Options for Hierarchical Reinforcement Learning</a></h3>
+          <p class="research-authors">C Wibault, A Gorceix, AL Villares, <strong>A Zakharov</strong>, E Chatzaroulas, M Matthews, E Pignatelli, J Foerster</p>
+          <p class="research-venue">Preprint, 2026</p>
+        </div>
+      </div>
+
+      <div class="research-item">
+        <img src="/assets/img/lada.png" alt="LADA" class="research-image">
+        <div class="research-content">
+          <h3><a href="https://arxiv.org/abs/2609.27747" target="_blank">Less Language, More Latents: Annotation-Efficient VLAs for Driving</a></h3>
+          <p class="research-authors"><strong>A Zakharov</strong>, K Oksuz, PK Dokania</p>
+          <p class="research-venue">NeurIPS, 2026</p>
+        </div>
+      </div>
+
+      <div class="research-item">
         <img src="/assets/img/MaskLAM2.png" alt="MaskLAM" class="research-image">
         <div class="research-content">
           <h3><a href="https://arxiv.org/abs/2602.02259" target="_blank">Segment to Focus: Guiding Latent Action Models in the Presence of Distractors</a></h3>
