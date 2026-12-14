@@ -4,65 +4,109 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  
+
   <title>
     {% if page.title == "Home" %}
-      {{ site.title }} - {{ site.tagline }}
+      {{ site.title }} — {{ site.tagline }}
     {% else %}
-      {{ page.title }} - {{ site.title }}
+      {{ page.title }} — {{ site.title }}
     {% endif %}
   </title>
-  
+
   <meta name="description" content="{{ site.description }}">
   <meta name="author" content="{{ site.author.name }}">
-  
-  <!-- CSS -->
-  <link rel="stylesheet" href="/public/css/minimalist.css">
-  
+
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/public/css/minimalist.css">
+
   <!-- Icons -->
   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/public/apple-touch-icon-144-precomposed.png">
   <link rel="shortcut icon" href="/public/favicon.ico">
-  
+
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="RSS" href="/atom.xml">
-  
+
   {% include google-analytics.html %}
 </head>
 
 <body>
-  <header class="header">
-    <div class="header-content">
-      <a href="/" class="logo">{{ site.title }}</a>
-      <div class="mobile-menu-toggle">
-        <span></span>
-        <span></span>
-        <span></span>
+  <div class="site-shell">
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="profile-block">
+          <a href="/" class="profile-photo-link" aria-label="Home">
+            <img src="/assets/img/logo6.jpg" alt="Alexey Zakharov" class="profile-photo">
+          </a>
+          <div class="profile-identity">
+            <a href="/" class="profile-name">Alexey Zakharov</a>
+            <p class="profile-role">
+              PhD Student, University of Oxford<br>
+              Intern, Meta Robotics
+            </p>
+          </div>
+        </div>
+
+        <div class="profile-tags" aria-label="Research topics">
+          <span class="topic-tag">Model-Based RL</span>
+          <span class="topic-tag">VLAs</span>
+          <span class="topic-tag">LAMs</span>
+          <span class="topic-tag">Robotics</span>
+        </div>
       </div>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="/" {% if page.url == "/" %}class="active"{% endif %}>Home</a></li>
-          <li><a href="/about" {% if page.url == "/about/" %}class="active"{% endif %}>About</a></li>
-          <li><a href="/research" {% if page.url == "/research/" %}class="active"{% endif %}>Research</a></li>
-        </ul>
+
+      <hr class="sidebar-divider">
+
+      <nav class="sidebar-nav" aria-label="Primary">
+        <a href="/" class="nav-item{% if page.url == '/' or page.url == '/index.html' %} active{% endif %}">
+          <span>Overview</span>
+        </a>
+        <a href="/research/" class="nav-item{% if page.url contains '/research' %} active{% endif %}">
+          <span>Publications</span>
+          <span class="nav-count">{{ site.data.publications | size }}</span>
+        </a>
+        <a href="/about/" class="nav-item{% if page.url contains '/about' %} active{% endif %}">
+          <span>About</span>
+        </a>
       </nav>
-    </div>
-  </header>
 
-  <main>
-    {{ content }}
-  </main>
+      <div class="sidebar-links" aria-label="External profiles">
+        <a href="{{ site.links.googlescholar }}" target="_blank" rel="noopener" class="ext-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          <span>Google Scholar</span>
+        </a>
+        {% if site.links.github %}
+        <a href="{{ site.links.github }}" target="_blank" rel="noopener" class="ext-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          <span>GitHub</span>
+        </a>
+        {% endif %}
+        <a href="{{ site.links.twitter }}" target="_blank" rel="noopener" class="ext-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+          <span>Twitter / X</span>
+        </a>
+        <a href="mailto:{{ site.links.email }}" class="ext-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>Email</span>
+        </a>
+      </div>
+    </aside>
 
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; {{ 'now' | date: "%Y" }} {{ site.author.name }}. Built with Jekyll.</p>
-    </div>
-  </footer>
+    <main class="main">
+      <div class="main-inner">
+        {{ content }}
+      </div>
 
-  <!-- JavaScript -->
+      <footer class="site-footer">
+        <p>&copy; {{ 'now' | date: "%Y" }} Alexey Zakharov · University of Oxford</p>
+      </footer>
+    </main>
+  </div>
+
   <script src="/public/js/main.js"></script>
 </body>
 </html>

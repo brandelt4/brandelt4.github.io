@@ -3,117 +3,59 @@ layout: default
 title: Home
 ---
 
-<section class="hero">
-  <div class="container">
-    <div class="hero-content animate-fade-in-up">
-      <img src="/assets/img/logo6.jpg" alt="{{ site.author.name }}" class="profile-image">
-      <h1>{{ site.author.name }}</h1>
-      <p class="tagline">{{ site.tagline }}</p>
-      <p class="description">
-        {{ site.author.affiliation }} • {{ site.author.lab }}
-      </p>
-      
-      <div class="social-links">
-        <a href="mailto:{{ site.links.email }}" class="social-link">
-          <span>📧</span>
-          <span>Email</span>
-        </a>
-        <a href="{{ site.links.googlescholar }}" class="social-link" target="_blank">
-          <span>🎓</span>
-          <span>Google Scholar</span>
-        </a>
-        <a href="{{ site.links.twitter }}" class="social-link" target="_blank">
-          <span>🐦</span>
-          <span>Twitter</span>
-        </a>
-        {% if site.links.github %}
-        <a href="{{ site.links.github }}" class="social-link" target="_blank">
-          <span>💻</span>
-          <span>GitHub</span>
-        </a>
-        {% endif %}
-      </div>
-    </div>
+<section class="content-block" id="about">
+  <h2 class="section-label">About</h2>
+  <div class="prose">
+    <p>
+      My name is <strong>Alexey Zakharov</strong>, and I am a PhD student at the <strong>Whiteson Research Lab</strong>
+      at the University of Oxford, where I am supervised by
+      <a href="https://www.cs.ox.ac.uk/people/shimon.whiteson/" target="_blank" rel="noopener">Prof. Shimon Whiteson</a>.
+      I am also currently a Research Scientist Intern at <strong>Meta</strong>, working on <strong>robotics and dexterous manipulation</strong>.
+      Previously, I was at <strong>Five AI</strong> researching autonomous driving using VLAs.
+    </p>
+
+    <p>
+      My research focuses on building adaptive agents that can safely navigate complex environments to achieve desired outcomes.
+      I am particularly interested in <strong>model-based reinforcement learning, latent action models, VLAs, and foundation models</strong>.
+    </p>
+
+    <p>
+      Previously, I worked as a research associate at <strong>Huawei 2012 Laboratories</strong> in London,
+      focusing on Bayesian model-based RL, representation learning, and generative models.
+      I hold a Master's degree in Artificial Intelligence from <strong>Imperial College London</strong>.
+    </p>
   </div>
 </section>
 
-<section class="main-content">
-  <div class="container">
-    <div class="content-section animate-fade-in-up">
-      <h2 class="section-title">About Me</h2>
-      <div class="about-content">
-        <p>
-          My name is <strong>Alexey Zakharov</strong>, and I am a PhD student at the <strong>Whiteson Research Lab</strong> 
-      at the University of Oxford, where I am supervised by 
-      <a href="https://www.cs.ox.ac.uk/people/shimon.whiteson/" target="_blank">Prof Shimon Whiteson</a>. I am also currently a Research Scientist Intern at <strong>Meta</strong>, working on <strong>robotics and dexterous manipulation</strong>. Previously, I was at <strong>Five AI</strong> researching autonomous driving using VLAs. 
-        </p>
-        
-        <p>
-          My research focuses on building adaptive agents that can safely navigate complex environments to achieve desired outcomes. 
-          I am particularly interested in <strong>model-based reinforcement learning, VLAs, and foundation models</strong>.
-        </p>
-        
-        <p>
-          Previously, I worked as a research associate at <strong>Huawei 2012 Laboratories</strong> in London, 
-          focusing on Bayesian model-based RL, representation learning, and generative models. 
-          I hold a Master's degree in Artificial Intelligence from <strong>Imperial College London</strong>.
-        </p>
-        
-        <p style="text-align: center; margin-top: 2rem;">
-          <a href="/research" class="social-link">
-            <span>🔬</span>
-            <span>View My Research</span>
-          </a>
-        </p>
-      </div>
+<section class="content-block" id="updates">
+  <h2 class="section-label">Recent Updates</h2>
+  <div class="updates-card">
+    {% for item in site.data.updates %}
+    <div class="update-row">
+      <span class="update-date">{{ item.date }}</span>
+      <span class="update-text">{{ item.text }}</span>
     </div>
-    
-    <div class="content-section animate-fade-in-up">
-      <h2 class="section-title">Recent Research</h2>
-      <div class="research-grid">
-        <div class="research-item">
-          <img src="/assets/img/qso.png" alt="Q-Shaped Options" class="research-image">
-          <div class="research-content">
-            <h3><a href="https://arxiv.org/abs/2610.12135" target="_blank">Q-Shaped Options for Hierarchical Reinforcement Learning</a></h3>
-            <p class="research-authors">C Wibault, A Gorceix, AL Villares, <strong>A Zakharov</strong>, E Chatzaroulas, M Matthews, E Pignatelli, J Foerster</p>
-            <p class="research-venue">Preprint, 2026</p>
-          </div>
-        </div>
-        <div class="research-item">
-          <img src="/assets/img/lada.png" alt="LADA" class="research-image">
-          <div class="research-content">
-            <h3><a href="https://arxiv.org/abs/2609.27747" target="_blank">Less Language, More Latents: Annotation-Efficient VLAs for Driving</a></h3>
-            <p class="research-authors"><strong>A Zakharov</strong>, K Oksuz, PK Dokania</p>
-            <p class="research-venue">NeurIPS, 2026</p>
-          </div>
-        </div>
-        <div class="research-item">
-          <img src="/assets/img/MaskLAM2.png" alt="MaskLAM" class="research-image">
-          <div class="research-content">
-            <h3><a href="https://arxiv.org/abs/2602.02259" target="_blank">Segment to Focus: Guiding Latent Action Models in the Presence of Distractors</a></h3>
-            <p class="research-authors">H Adnan, MT Jackson, <strong>A Zakharov</strong></p>
-            <p class="research-venue">Preprint, 2026</p>
-          </div>
-        </div>
-        <div class="research-item">
-          <img src="/assets/img/goalladder.gif" alt="GoalLadder" class="research-image">
-          <div class="research-content">
-            <h3><a href="https://arxiv.org/abs/2506.16396" target="_blank">GoalLadder: Incremental goal discovery with vision-language models</a></h3>
-            <p class="research-authors"><strong>A Zakharov</strong>, S Whiteson</p>
-            <p class="research-venue">NeurIPS, 2025</p>
-          </div>
-        </div>
-      </div>
-      
-      <p style="text-align: center; margin-top: 3rem;">
-        <a href="/research" class="social-link">
-          <span>📄</span>
-          <span>View All Publications</span>
-        </a>
-      </p>
-    </div>
+    {% endfor %}
   </div>
 </section>
 
+<section class="content-block" id="publications">
+  {% assign recent_count = site.data.publications | where: "recent", true | size %}
+  <div class="section-header">
+    <h2 class="section-label">Publications</h2>
+    <div class="filter-pills" role="group" aria-label="Filter publications">
+      <button type="button" class="filter-pill active" data-pub-filter="recent" aria-pressed="true">Recent ({{ recent_count }})</button>
+      <button type="button" class="filter-pill" data-pub-filter="all" aria-pressed="false">All ({{ site.data.publications | size }})</button>
+    </div>
+  </div>
 
+  <div class="pub-list" id="home-pub-list">
+    {% for pub in site.data.publications %}
+      {% include publication-row.html default_recent=true %}
+    {% endfor %}
+  </div>
 
+  <div class="section-more" id="home-pub-more">
+    <a href="/research/" class="inline-cta">View full research page &rarr;</a>
+  </div>
+</section>

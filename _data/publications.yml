@@ -1,0 +1,132 @@
+- title: "Q-Shaped Options for Hierarchical Reinforcement Learning"
+  url: "https://arxiv.org/abs/2610.12135"
+  link_label: "arXiv"
+  code_url: "https://github.com/CWibault/QSO"
+  authors: "C Wibault, A Gorceix, AL Villares, <strong>A Zakharov</strong>, E Chatzaroulas, M Matthews, E Pignatelli, J Foerster"
+  venue: "Preprint, 2026"
+  year: 2026
+  highlight: false
+  recent: true
+  image: "/assets/img/qso.png"
+  alt: "Q-Shaped Options"
+  thumb_fit: "contain"
+
+- title: "Less Language, More Latents: Annotation-Efficient VLAs for Driving"
+  url: "https://arxiv.org/abs/2609.27747"
+  link_label: "arXiv"
+  authors: "<strong>A Zakharov</strong>, K Oksuz, PK Dokania"
+  venue: "NeurIPS, 2026"
+  year: 2026
+  highlight: true
+  recent: true
+  image: "/assets/img/lada.png"
+  alt: "LADA"
+  thumb_fit: "contain"
+
+- title: "Segment to Focus: Guiding Latent Action Models in the Presence of Distractors"
+  url: "https://arxiv.org/abs/2602.02259"
+  link_label: "arXiv"
+  authors: "H Adnan, MT Jackson, <strong>A Zakharov</strong>"
+  venue: "Preprint, 2026"
+  year: 2026
+  highlight: false
+  recent: true
+  image: "/assets/img/MaskLAM2.png"
+  alt: "MaskLAM"
+  thumb_fit: "contain"
+
+- title: "GoalLadder: Incremental goal discovery with vision-language models"
+  url: "https://arxiv.org/abs/2506.16396"
+  link_label: "arXiv"
+  authors: "<strong>A Zakharov</strong>, S Whiteson"
+  venue: "NeurIPS, 2025"
+  year: 2025
+  highlight: true
+  recent: true
+  image: "/assets/img/goalladder.gif"
+  alt: "GoalLadder"
+  thumb_fit: "cover"
+
+- title: "Long-horizon video prediction using a dynamic latent hierarchy"
+  url: "https://arxiv.org/abs/2212.14376"
+  link_label: "arXiv"
+  authors: "<strong>A Zakharov</strong>, Q Guo, Z Fountas"
+  venue: "Preprint, 2022"
+  year: 2022
+  highlight: false
+  recent: false
+  image: "/assets/img/long-horizon.gif"
+  alt: "Long-horizon video prediction"
+  thumb_fit: "cover"
+
+- title: "Modelling non-reinforced preferences using selective attention"
+  url: "https://arxiv.org/abs/2207.13699"
+  link_label: "arXiv"
+  authors: "N Sajid, P Tigas, Z Fountas, Q Guo, <strong>A Zakharov</strong>, L Da Costa"
+  venue: "NeurIPS 2022, WiML"
+  year: 2022
+  highlight: true
+  recent: false
+  image: "/assets/img/non-reinforced.png"
+  alt: "Non-reinforced preferences"
+  thumb_fit: "contain"
+
+- title: "Variational predictive routing with nested subjective timescales"
+  url: "https://vpr-model.github.io/"
+  link_label: "Project"
+  authors: "<strong>A Zakharov</strong>, Q Guo, Z Fountas"
+  venue: "ICLR 2022"
+  year: 2022
+  highlight: true
+  recent: false
+  image: "/assets/img/vpr.gif"
+  alt: "Variational predictive routing"
+  thumb_fit: "cover"
+
+- title: "Bayesian sense of time in biological and artificial brains"
+  url: "https://arxiv.org/pdf/2201.05464"
+  link_label: "PDF"
+  authors: "Z Fountas*, <strong>A Zakharov</strong>* (*equal contribution)"
+  venue: "Book chapter in Time and Science 2022, World Scientific Publishing"
+  year: 2022
+  highlight: false
+  recent: false
+  image: "/assets/img/sand.gif"
+  alt: "Bayesian sense of time"
+  thumb_fit: "cover"
+
+- title: "Exploration and preference satisfaction trade-off in reward-free learning"
+  url: "https://ucbtns.github.io/explore/index.html"
+  link_label: "Project"
+  authors: "N Sajid, P Tigas, <strong>A Zakharov</strong>, Z Fountas, K Friston"
+  venue: "ICML 2021, WURL"
+  year: 2021
+  highlight: true
+  recent: false
+  image: "/assets/img/explore.gif"
+  alt: "Exploration and preference satisfaction"
+  thumb_fit: "cover"
+
+- title: "Episodic memory for subjective-timescale models"
+  url: "https://openreview.net/pdf?id=30lZDhrjonR"
+  link_label: "PDF"
+  authors: "<strong>A Zakharov</strong>, M Crosby, Z Fountas"
+  venue: "ICML 2021, WURL"
+  year: 2021
+  highlight: true
+  recent: false
+  image: "/assets/img/stm2.gif"
+  alt: "Episodic memory"
+  thumb_fit: "cover"
+
+- title: "Geometric Deep Learning for Post-Menstrual Age Prediction"
+  url: "https://link.springer.com/chapter/10.1007/978-3-030-60365-6_17"
+  link_label: "Paper"
+  authors: "V Vosylius, A Wang, C Waters, <strong>A Zakharov</strong>, et al."
+  venue: "International Workshop on Graphs in Biomedical Image Analysis 2020"
+  year: 2020
+  highlight: false
+  recent: false
+  image: "/assets/img/brain.gif"
+  alt: "Geometric Deep Learning"
+  thumb_fit: "cover"
